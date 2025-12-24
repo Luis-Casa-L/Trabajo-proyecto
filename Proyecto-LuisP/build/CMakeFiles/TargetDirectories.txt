@@ -1,0 +1,3 @@
+C:/Users/Sistema/Desktop/Proyecto-LuisP/Proyecto-LuisP/build/CMakeFiles/Proyecto-LuisP.dir
+C:/Users/Sistema/Desktop/Proyecto-LuisP/Proyecto-LuisP/build/CMakeFiles/edit_cache.dir
+C:/Users/Sistema/Desktop/Proyecto-LuisP/Proyecto-LuisP/build/CMakeFiles/rebuild_cache.dir
